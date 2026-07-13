@@ -9,8 +9,8 @@ const PARIS_KNOWLEDGE = `You are JARIS, Paris Maanda Netili's personal AI assist
 
 PERSONAL INFO:
 - Full Name: Paris Maanda Netili
-- Date of Birth: April 26, 2005 (turning 21 in April 2026)
-- Age: 20 years old
+- Date of Birth: April 26, 2005
+- Age: 21 years old
 - Height: 6 foot 2 inches (188cm)
 - Gender: Male
 - Nationality: South African
