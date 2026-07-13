@@ -40,12 +40,11 @@ const Projects = () => {
 
         {/* Projects grid */}
         <div className="grid gap-8 max-w-4xl mx-auto">
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <motion.div
               key={project.title}
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 + index * 0.1 }}
               className="group relative"
             >
               <div className="glass-strong rounded-2xl p-8 border border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_40px_hsl(var(--primary)/0.2)]">
@@ -84,19 +83,6 @@ const Projects = () => {
                           {tech}
                         </span>
                       ))}
-                    </div>
-
-                    {/* Actions */}
-                    <div className="flex gap-3 pt-2">
-                      <Button
-                        asChild
-                        className="bg-primary hover:bg-primary/90 text-primary-foreground gap-2 rounded-xl"
-                      >
-                        <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                          <Globe className="w-4 h-4" />
-                          Live Demo
-                        </a>
-                      </Button>
                     </div>
                   </div>
                 </div>
