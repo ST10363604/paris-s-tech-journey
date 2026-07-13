@@ -81,7 +81,7 @@ const About = () => {
             <div className="grid md:grid-cols-2 gap-8">
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  I'm a 20-year-old South African technology enthusiast currently in my final year 
+                  I'm a 21-year-old South African technology enthusiast currently in my final year 
                   pursuing a Bachelor of Information Technology in Business Systems at IIE Rosebank College. 
                   Standing at 6'2", I bring both physical and intellectual presence to every 
                   endeavor I undertake.
@@ -110,7 +110,7 @@ const About = () => {
             {/* Quick facts */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 pt-8 border-t border-white/10">
               {[
-                { label: "Age", value: "20 (April 26)" },
+                { label: "Age", value: "21 (April 26)" },
                 { label: "Height", value: "6'2\" (188cm)" },
                 { label: "Status", value: "Student" },
                 { label: "Goal", value: "Big Tech" },

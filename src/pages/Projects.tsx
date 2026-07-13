@@ -1,19 +1,8 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, Globe } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
-const projects: { title: string; description: string; tech: string[]; liveUrl: string; image: string; featured: boolean }[] = [
-  {
-    title: "Weather App",
-    description: "A sleek weather application that delivers real-time forecasts, current conditions, and location-based weather data with a clean, responsive interface.",
-    tech: ["React", "TypeScript", "Weather API", "Tailwind CSS"],
-    liveUrl: "https://splendid-seahorse-6be114.netlify.app/",
-    image: "🌤️",
-    featured: true,
-  },
-];
+const projects: { title: string; description: string; tech: string[]; liveUrl: string; image: string; featured: boolean }[] = [];
 
 const Projects = () => {
   return (
@@ -51,12 +40,11 @@ const Projects = () => {
 
         {/* Projects grid */}
         <div className="grid gap-8 max-w-4xl mx-auto">
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <motion.div
               key={project.title}
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 + index * 0.1 }}
               className="group relative"
             >
               <div className="glass-strong rounded-2xl p-8 border border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_40px_hsl(var(--primary)/0.2)]">
@@ -95,19 +83,6 @@ const Projects = () => {
                           {tech}
                         </span>
                       ))}
-                    </div>
-
-                    {/* Actions */}
-                    <div className="flex gap-3 pt-2">
-                      <Button
-                        asChild
-                        className="bg-primary hover:bg-primary/90 text-primary-foreground gap-2 rounded-xl"
-                      >
-                        <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                          <Globe className="w-4 h-4" />
-                          Live Demo
-                        </a>
-                      </Button>
                     </div>
                   </div>
                 </div>
