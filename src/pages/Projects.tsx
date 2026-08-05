@@ -50,11 +50,14 @@ const Projects = () => {
         {/* Projects grid */}
         <div className="grid gap-8 max-w-4xl mx-auto">
           {projects.map((project) => (
-            <motion.div
+            <motion.a
               key={project.title}
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              className="group relative"
+              className="group relative block cursor-pointer"
             >
               <div className="glass-strong rounded-2xl p-8 border border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_40px_hsl(var(--primary)/0.2)]">
                 {project.featured && (
