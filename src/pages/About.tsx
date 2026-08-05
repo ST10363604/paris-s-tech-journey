@@ -108,10 +108,9 @@ const About = () => {
             </div>
 
             {/* Quick facts */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 pt-8 border-t border-white/10">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-8 pt-8 border-t border-white/10">
               {[
                 { label: "Age", value: "21 (April 26)" },
-                { label: "Height", value: "6'2\" (188cm)" },
                 { label: "Status", value: "Student" },
                 { label: "Goal", value: "Big Tech" },
               ].map((fact, i) => (
