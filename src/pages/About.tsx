@@ -83,8 +83,7 @@ const About = () => {
                 <p>
                   I'm a 21-year-old South African technology enthusiast currently in my final year 
                   pursuing a Bachelor of Information Technology in Business Systems at IIE Rosebank College. 
-                  Standing at 6'2", I bring both physical and intellectual presence to every 
-                  endeavor I undertake.
+                  I bring dedication and intellectual curiosity to every endeavor I undertake.
                 </p>
                 <p>
                   My passion lies in building software solutions that improve business processes 
