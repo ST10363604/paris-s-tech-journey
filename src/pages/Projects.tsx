@@ -2,7 +2,16 @@ import { motion } from "framer-motion";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
-const projects: { title: string; description: string; tech: string[]; liveUrl: string; image: string; featured: boolean }[] = [];
+const projects: { title: string; description: string; tech: string[]; liveUrl: string; image: string; featured: boolean }[] = [
+  {
+    title: "Vesta Bank",
+    description: "A modern banking website for Vesta Finance, featuring a clean financial interface and responsive design for managing and exploring banking services online.",
+    tech: ["Web Development", "Responsive Design", "Fintech UI"],
+    liveUrl: "https://vesta-finance.vercel.app",
+    image: "🏦",
+    featured: true,
+  },
+];
 
 const Projects = () => {
   return (

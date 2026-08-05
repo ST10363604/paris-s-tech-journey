@@ -73,8 +73,7 @@ const HomePage = () => {
                 IT and Business Systems student at IIE Rosebank College, passionate about 
                 building software solutions that improve business processes and organizational 
                 performance. Strong foundation in software development, systems analysis, 
-                databases, and IT support. Experienced in developing practical projects 
-                including real-time web apps, booking systems, CRM solutions, and AI-powered chatbots.
+                databases, and IT support.
               </motion.p>
 
               {/* Location & Contact */}
