@@ -11,6 +11,23 @@ const projects: { title: string; description: string; tech: string[]; liveUrl: s
     image: "🏦",
     featured: true,
   },
+  {
+    title: "VESTA Hyper",
+    description: "A retail inventory management system for VESTA Hyper, covering stock control with a barcode system, point of sale, invoicing, supplier management, and reporting with analytics for day-to-day business operations.",
+    tech: [
+      "Inventory Management",
+      "Barcode System",
+      "POS",
+      "Invoicing",
+      "Supplier Management",
+      "Reports",
+      "Analytics",
+      "Business Operations",
+    ],
+    liveUrl: "https://vesta-hyper-stock-flow.vercel.app/",
+    image: "🛒",
+    featured: true,
+  },
 ];
 
 const Projects = () => {

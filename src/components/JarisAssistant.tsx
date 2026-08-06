@@ -11,7 +11,7 @@ interface Message {
 }
 
 const exampleQuestions = [
-  "How tall is Paris?",
+  "What projects has Paris built?",
   "How old is Paris?",
   "What programming languages does Paris know?",
   "Where did Paris study?",
