@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { User, Code, Briefcase, Heart, Languages, Target } from "lucide-react";
+import { User, Code, Briefcase, Languages } from "lucide-react";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
@@ -217,29 +217,6 @@ const About = () => {
             </div>
           </motion.section>
 
-          {/* Career Objective */}
-          <motion.section
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.8 }}
-            className="glass-strong rounded-2xl p-8 border border-primary/20 bg-gradient-to-br from-primary/5 to-secondary/5"
-          >
-            <div className="flex items-center gap-3 mb-6">
-              <div className="p-3 rounded-xl bg-primary/10 border border-primary/20">
-                <Target className="w-6 h-6 text-primary" />
-              </div>
-              <h2 className="text-2xl font-display font-bold text-foreground">
-                Career Objective
-              </h2>
-            </div>
-            
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              I'm seeking an internship or entry-level opportunity to apply my technical knowledge, 
-              problem-solving abilities, and business insight in a dynamic environment. My goal is 
-              to contribute to innovative projects at leading technology companies while continuing 
-              to grow as a developer and business systems analyst.
-            </p>
-          </motion.section>
         </div>
       </main>
 

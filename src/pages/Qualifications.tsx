@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Award, Calendar, ExternalLink, FileText, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
@@ -28,7 +29,24 @@ const education = [
   },
 ];
 
-const certificates = [
+const certificates: {
+  title: string;
+  issuer: string;
+  date: string;
+  achievement?: string;
+  certificateId: string;
+  downloadUrl: string;
+  badge?: string;
+}[] = [
+  {
+    title: "Introduction to Cybersecurity",
+    issuer: "Cisco Networking Academy",
+    date: "October 2026",
+    achievement: "Verified Badge",
+    certificateId: "Cisco Verified",
+    downloadUrl: "/certificates/Introduction_to_Cybersecurity_Cisco.pdf",
+    badge: cyberBadge,
+  },
   {
     title: "Higher Certificate in Information Technology in Support Services",
     issuer: "IIE (The Independent Institute of Education)",
@@ -175,9 +193,17 @@ const Qualifications = () => {
                   className="group glass-strong rounded-xl p-6 border border-white/10 hover:border-primary/40 transition-all duration-300 hover:shadow-[0_0_30px_hsl(var(--primary)/0.15)]"
                 >
                   <div className="flex items-start justify-between mb-4">
-                    <div className="p-3 rounded-xl bg-gradient-to-br from-primary/20 to-secondary/20 border border-primary/20">
-                      <FileText className="w-6 h-6 text-primary" />
-                    </div>
+                    {cert.badge ? (
+                      <img
+                        src={cert.badge}
+                        alt={`${cert.title} badge`}
+                        className="w-16 h-16 rounded-xl border border-primary/20 object-cover"
+                      />
+                    ) : (
+                      <div className="p-3 rounded-xl bg-gradient-to-br from-primary/20 to-secondary/20 border border-primary/20">
+                        <FileText className="w-6 h-6 text-primary" />
+                      </div>
+                    )}
                     {cert.achievement && (
                       <span className="px-2 py-1 rounded-lg text-xs font-medium bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">
                         {cert.achievement}
