@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Award, Calendar, ExternalLink, FileText, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import cyberBadge from "@/assets/introduction-to-cybersecurity.png.asset.json";
+import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
