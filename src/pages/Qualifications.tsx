@@ -29,7 +29,15 @@ const education = [
   },
 ];
 
-const certificates = [
+const certificates: {
+  title: string;
+  issuer: string;
+  date: string;
+  achievement?: string;
+  certificateId: string;
+  downloadUrl: string;
+  badge?: string;
+}[] = [
   {
     title: "Introduction to Cybersecurity",
     issuer: "Cisco Networking Academy",
