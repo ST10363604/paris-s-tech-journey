@@ -45,7 +45,7 @@ const certificates: {
     achievement: "Verified Badge",
     certificateId: "Cisco Verified",
     downloadUrl: "/certificates/Introduction_to_Cybersecurity_Cisco.pdf",
-    badge: cyberBadge.url,
+    badge: cyberBadge,
   },
   {
     title: "Higher Certificate in Information Technology in Support Services",
