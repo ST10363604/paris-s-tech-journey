@@ -3,6 +3,7 @@ import { Award, Calendar, ExternalLink, FileText, GraduationCap } from "lucide-r
 import { Button } from "@/components/ui/button";
 import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
 import networkingBadge from "@/assets/networking-basics.png";
+import osBadge from "@/assets/operating-systems-basics.png";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
