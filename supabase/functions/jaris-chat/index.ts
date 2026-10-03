@@ -46,6 +46,7 @@ CERTIFICATIONS:
 - Learn Advanced C++ (Simplilearn SkillUp) — Certificate of Completion (23 Jan 2026)
 - Introduction to Cybersecurity — Certificate of Course Completion (Cisco Networking Academy) (2 Oct 2026)
 - Networking Basics — Certificate of Completion (Cisco Networking Academy) (3 Oct 2026)
+- Operating Systems Basics — Certificate of Course Completion (Cisco Networking Academy) (3 Oct 2026) — covers Windows architecture and admin tools, Linux shell and basic Linux security, network connectivity on mobile devices, and mobile operating systems
 
 SOFT SKILLS:
 Strong communication and teamwork; analytical thinking and troubleshooting; adaptability, time management and reliability; attention to detail and eagerness to learn.
