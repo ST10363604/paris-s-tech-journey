@@ -3,6 +3,7 @@ import { Award, Calendar, ExternalLink, FileText, GraduationCap } from "lucide-r
 import { Button } from "@/components/ui/button";
 import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
 import networkingBadge from "@/assets/networking-basics.png";
+import osBadge from "@/assets/operating-systems-basics.png";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
@@ -56,6 +57,15 @@ const certificates: {
     certificateId: "Cisco Verified",
     downloadUrl: "/certificates/Networking_Basics_Cisco.pdf",
     badge: networkingBadge,
+  },
+  {
+    title: "Operating Systems Basics",
+    issuer: "Cisco Networking Academy",
+    date: "October 2026",
+    achievement: "Verified Badge",
+    certificateId: "Cisco Verified",
+    downloadUrl: "/certificates/Operating_Systems_Basics_Cisco.pdf",
+    badge: osBadge,
   },
   {
     title: "Higher Certificate in Information Technology in Support Services",
