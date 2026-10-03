@@ -59,6 +59,15 @@ const certificates: {
     badge: networkingBadge,
   },
   {
+    title: "Operating Systems Basics",
+    issuer: "Cisco Networking Academy",
+    date: "October 2026",
+    achievement: "Verified Badge",
+    certificateId: "Cisco Verified",
+    downloadUrl: "/certificates/Operating_Systems_Basics_Cisco.pdf",
+    badge: osBadge,
+  },
+  {
     title: "Higher Certificate in Information Technology in Support Services",
     issuer: "IIE (The Independent Institute of Education)",
     date: "December 2023",
