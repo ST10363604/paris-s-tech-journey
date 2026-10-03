@@ -82,7 +82,7 @@ const About = () => {
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
                   I'm a 21-year-old South African technology enthusiast currently in my final year 
-                  pursuing a Bachelor of Information Technology in Business Systems at IIE Rosebank College. 
+                  pursuing a Bachelor of Information Technology in Business Systems at Rosebank International University (RIU). 
                   I bring dedication and intellectual curiosity to every endeavor I undertake.
                 </p>
                 <p>

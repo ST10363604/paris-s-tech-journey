@@ -7,8 +7,8 @@ import JarisAssistant from "@/components/JarisAssistant";
 const HomePage = () => {
   const handleDownloadCV = () => {
     const link = document.createElement("a");
-    link.href = "/Paris_Netili_CV.docx";
-    link.download = "Paris_Netili_CV.docx";
+    link.href = "/Paris_Netili_CV.pdf";
+    link.download = "Paris_Netili_CV.pdf";
     link.click();
   };
 
@@ -70,7 +70,7 @@ const HomePage = () => {
                 transition={{ delay: 0.4 }}
                 className="text-muted-foreground text-lg leading-relaxed max-w-lg"
               >
-                IT and Business Systems student at IIE Rosebank College, passionate about 
+                IT and Business Systems student at Rosebank International University (RIU), passionate about 
                 building software solutions that improve business processes and organizational 
                 performance. Strong foundation in software development, systems analysis, 
                 databases, and IT support.

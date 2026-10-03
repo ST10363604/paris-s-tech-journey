@@ -2,12 +2,13 @@ import { motion } from "framer-motion";
 import { Award, Calendar, ExternalLink, FileText, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
+import networkingBadge from "@/assets/networking-basics.png";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
 const education = [
   {
-    institution: "IIE Rosebank College",
+    institution: "Rosebank International University (RIU)",
     qualification: "Bachelor of Information Technology in Business Systems",
     year: "Expected 2026",
     status: "Current - Final Year",
@@ -46,6 +47,15 @@ const certificates: {
     certificateId: "Cisco Verified",
     downloadUrl: "/certificates/Introduction_to_Cybersecurity_Cisco.pdf",
     badge: cyberBadge,
+  },
+  {
+    title: "Networking Basics",
+    issuer: "Cisco Networking Academy",
+    date: "October 2026",
+    achievement: "Verified Badge",
+    certificateId: "Cisco Verified",
+    downloadUrl: "/certificates/Networking_Basics_Cisco.pdf",
+    badge: networkingBadge,
   },
   {
     title: "Higher Certificate in Information Technology in Support Services",
