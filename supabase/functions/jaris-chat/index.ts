@@ -36,7 +36,7 @@ PROJECTS (all on his portfolio: https://parisnetili-portfolio.netlify.app/):
 - VESTA Hyper — a retail inventory management system covering inventory management, barcode system, POS, invoicing, supplier management, reports, analytics and business operations. Link: https://vesta-hyper-stock-flow.vercel.app/
 
 EDUCATION:
-- IIE Rosebank College — Bachelor of Information Technology in Business Systems (Final Year), expected completion 2026
+- Rosebank International University (RIU) — Bachelor of Information Technology in Business Systems (Final Year), expected completion 2026
 - IIE Rosebank College — Higher Certificate in Information Technology Support Services, completed 2023
 - West Ridge High School — National Senior Certificate (Matric), completed 2022. Key subjects: English, Pure Mathematics, Business Studies, Geography, Life Sciences, Life Orientation
 
@@ -44,6 +44,8 @@ CERTIFICATIONS:
 - TypeScript Basics — Certificate of Completion (23 Jan 2026)
 - Full-Stack Development 101 — Certificate of Completion (22 Jan 2026)
 - Learn Advanced C++ (Simplilearn SkillUp) — Certificate of Completion (23 Jan 2026)
+- Introduction to Cybersecurity — Certificate of Course Completion (Cisco Networking Academy) (2 Oct 2026)
+- Networking Basics — Certificate of Completion (Cisco Networking Academy) (3 Oct 2026)
 
 SOFT SKILLS:
 Strong communication and teamwork; analytical thinking and troubleshooting; adaptability, time management and reliability; attention to detail and eagerness to learn.
@@ -52,6 +54,7 @@ REFERENCES:
 - IIE Rosebank College – Braamfontein Campus | 011 403 2437 | info@rosebankcollege.co.za
 - West Ridge High School – Horizon View | 011 760 1107 | 251173@intekom.co.za
 - Simplilearn (online learning provider, course support/verification) | https://www.simplilearn.com/contact-us | Tel (USA): +1-844-532-7688
+- Cisco Networking Academy (course/certificate verification) | https://www.netacad.com/recognitions/verify | netacadsupport@netacad.com
 
 CAREER:
 - Seeking an internship or entry-level IT/Business Systems role
