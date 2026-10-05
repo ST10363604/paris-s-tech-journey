@@ -216,7 +216,7 @@ const Qualifications = () => {
             <div className="grid md:grid-cols-2 gap-6">
               {certificates.map((cert, index) => (
                 <motion.div
-                  key={cert.certificateId}
+                  key={cert.title}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.7 + index * 0.1 }}
