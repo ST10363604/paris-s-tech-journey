@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
 import networkingBadge from "@/assets/networking-basics.png";
 import osBadge from "@/assets/operating-systems-basics.png";
+import ibmCybersecurityBadge from "@/assets/cybersecurity-fundamentals.png";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
@@ -40,6 +41,15 @@ const certificates: {
   downloadUrl: string;
   badge?: string;
 }[] = [
+  {
+    title: "Cybersecurity Fundamentals",
+    issuer: "IBM SkillsBuild",
+    date: "October 5, 2026",
+    achievement: "Digital Credential",
+    certificateId: "IBM SkillsBuild",
+    downloadUrl: "/certificates/IBM_Cybersecurity_Fundamentals.pdf",
+    badge: ibmCybersecurityBadge,
+  },
   {
     title: "Introduction to Cybersecurity",
     issuer: "Cisco Networking Academy",
@@ -206,7 +216,7 @@ const Qualifications = () => {
             <div className="grid md:grid-cols-2 gap-6">
               {certificates.map((cert, index) => (
                 <motion.div
-                  key={cert.certificateId}
+                  key={cert.title}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.7 + index * 0.1 }}
