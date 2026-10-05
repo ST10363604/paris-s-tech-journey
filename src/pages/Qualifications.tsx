@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
 import networkingBadge from "@/assets/networking-basics.png";
 import osBadge from "@/assets/operating-systems-basics.png";
+import ibmCybersecurityBadge from "@/assets/cybersecurity-fundamentals.png.asset.json";
+import ibmCybersecurityCertificate from "@/assets/IBM_Cybersecurity_Fundamentals.pdf.asset.json";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
@@ -40,6 +42,15 @@ const certificates: {
   downloadUrl: string;
   badge?: string;
 }[] = [
+  {
+    title: "Cybersecurity Fundamentals",
+    issuer: "IBM SkillsBuild",
+    date: "October 5, 2026",
+    achievement: "Digital Credential",
+    certificateId: "IBM SkillsBuild",
+    downloadUrl: ibmCybersecurityCertificate.url,
+    badge: ibmCybersecurityBadge.url,
+  },
   {
     title: "Introduction to Cybersecurity",
     issuer: "Cisco Networking Academy",

@@ -47,6 +47,7 @@ CERTIFICATIONS:
 - Introduction to Cybersecurity — Certificate of Course Completion (Cisco Networking Academy) (2 Oct 2026)
 - Networking Basics — Certificate of Completion (Cisco Networking Academy) (3 Oct 2026)
 - Operating Systems Basics — Certificate of Course Completion (Cisco Networking Academy) (3 Oct 2026) — covers Windows architecture and admin tools, Linux shell and basic Linux security, network connectivity on mobile devices, and mobile operating systems
+- Cybersecurity Fundamentals — IBM SkillsBuild (5 Oct 2026)
 
 SOFT SKILLS:
 Strong communication and teamwork; analytical thinking and troubleshooting; adaptability, time management and reliability; attention to detail and eagerness to learn.
@@ -56,6 +57,7 @@ REFERENCES:
 - West Ridge High School – Horizon View | 011 760 1107 | 251173@intekom.co.za
 - Simplilearn (online learning provider, course support/verification) | https://www.simplilearn.com/contact-us | Tel (USA): +1-844-532-7688
 - Cisco Networking Academy (course/certificate verification) | https://www.netacad.com/recognitions/verify | netacadsupport@netacad.com
+- IBM SkillsBuild (digital credential verification) | https://skillsbuild.org/digital-credentials
 
 CAREER:
 - Seeking an internship or entry-level IT/Business Systems role

@@ -1,13 +1,14 @@
 import { motion } from "framer-motion";
 import { Download, MapPin, Mail, Code, Terminal } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import cvAsset from "@/assets/Paris_Netili_CV.pdf.asset.json";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
 const HomePage = () => {
   const handleDownloadCV = () => {
     const link = document.createElement("a");
-    link.href = "/Paris_Netili_CV.pdf";
+    link.href = cvAsset.url;
     link.download = "Paris_Netili_CV.pdf";
     link.click();
   };
