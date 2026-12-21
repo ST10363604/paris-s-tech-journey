@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Download, MapPin, Mail, Code, Terminal } from "lucide-react";
+import { Download, MapPin, Mail, Code, Terminal, Github, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
@@ -13,9 +13,9 @@ const HomePage = () => {
   };
 
   const skills = [
-    "Python", "Java", "C#", "HTML/CSS", "JavaScript", 
-    "MySQL", "Azure", "React", "Node.js", "Git",
-    "Google Cloud", "Linux", "TypeScript"
+    "Python", "Java", "C#", "C++", "JavaScript", "TypeScript",
+    "React", "Node.js", "MySQL", "Microsoft Access", "Git",
+    "Azure", "Google Cloud", "Linux", "Windows 10/11"
   ];
 
   return (
@@ -59,7 +59,7 @@ const HomePage = () => {
                   <span className="text-gradient">Paris</span>
                 </h1>
                 <p className="text-2xl md:text-3xl text-foreground font-display mt-3">
-                  Software Developer
+                  IT & Business Systems Graduate
                 </p>
               </motion.div>
 
@@ -70,10 +70,9 @@ const HomePage = () => {
                 transition={{ delay: 0.4 }}
                 className="text-muted-foreground text-lg leading-relaxed max-w-lg"
               >
-                IT and Business Systems student at Rosebank International University (RIU), passionate about 
-                building software solutions that improve business processes and organizational 
-                performance. Strong foundation in software development, systems analysis, 
-                databases, and IT support.
+                Recent Bachelor of Information Technology in Business Systems graduate from Rosebank
+                International. I combine software development, systems analysis, databases, and IT
+                support with business knowledge to build solutions that improve how organizations work.
               </motion.p>
 
               {/* Location & Contact */}
@@ -130,6 +129,28 @@ const HomePage = () => {
                   <Download className="w-5 h-5 group-hover:animate-bounce" />
                   Download CV
                 </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  size="lg"
+                  className="gap-2 rounded-xl border-primary/30 px-5 font-display font-semibold hover:bg-primary/10"
+                >
+                  <a href="https://www.linkedin.com/in/paris-netili-a89794439/" target="_blank" rel="noopener noreferrer">
+                    <Linkedin className="h-5 w-5" />
+                    LinkedIn
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  size="lg"
+                  className="gap-2 rounded-xl border-primary/30 px-5 font-display font-semibold hover:bg-primary/10"
+                >
+                  <a href="https://github.com/ST10363604" target="_blank" rel="noopener noreferrer">
+                    <Github className="h-5 w-5" />
+                    GitHub
+                  </a>
+                </Button>
               </motion.div>
             </motion.div>
 
@@ -185,9 +206,9 @@ const HomePage = () => {
                       <span>cat skills.txt</span>
                     </div>
                     <div className="pl-6 text-foreground">
-                      <p>Python, Java, C#</p>
-                      <p>React, Node.js</p>
-                      <p>MySQL, Azure</p>
+                      <p>Python, Java, C++, C#</p>
+                      <p>React, Node.js, TypeScript</p>
+                      <p>MySQL, Git, Cloud</p>
                     </div>
                     
                     <div className="flex items-center gap-2 text-muted-foreground mt-3">

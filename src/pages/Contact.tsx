@@ -123,7 +123,7 @@ const Contact = () => {
               <div>
                 <p className="font-medium text-foreground">Available for opportunities</p>
                 <p className="text-sm text-muted-foreground">
-                  Open to internships & entry-level positions
+                  Seeking junior software development, business systems, or IT analyst roles
                 </p>
               </div>
             </div>
