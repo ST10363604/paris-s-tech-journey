@@ -10,18 +10,11 @@ import JarisAssistant from "@/components/JarisAssistant";
 
 const education = [
   {
-    institution: "Rosebank International University (RIU)",
+    institution: "Rosebank International",
     qualification: "Bachelor of Information Technology in Business Systems",
-    year: "Expected 2026",
-    status: "Current - Final Year",
+    year: "",
+    status: "Completed",
     icon: GraduationCap,
-  },
-  {
-    institution: "IIE Rosebank College",
-    qualification: "Higher Certificate in Information Technology in Support Services",
-    year: "2023",
-    status: "Completed with Distinction",
-    icon: Award,
   },
   {
     institution: "West Ridge High School",
@@ -78,31 +71,23 @@ const certificates: {
     badge: osBadge,
   },
   {
-    title: "Higher Certificate in Information Technology in Support Services",
-    issuer: "IIE (The Independent Institute of Education)",
-    date: "December 2023",
-    achievement: "With Distinction",
-    certificateId: "ST10363604",
-    downloadUrl: "/certificates/ST10363604_Certificate.pdf",
-  },
-  {
     title: "Full-Stack Development 101",
     issuer: "Online Course Certification",
-    date: "January 2026",
+    date: "January 22, 2026",
     certificateId: "9749636",
     downloadUrl: "/certificates/Full-Stack_Development_Certificate.pdf",
   },
   {
-    title: "Learn Advanced C++ Course",
-    issuer: "Ahmad Bazzi - Online Certification",
-    date: "January 2026",
+    title: "Learn Advanced C++ Course Online",
+    issuer: "Simplilearn SkillUp",
+    date: "January 23, 2026",
     certificateId: "9751575",
     downloadUrl: "/certificates/Advanced_C.pdf",
   },
   {
     title: "TypeScript Basics",
     issuer: "Online Course Certification",
-    date: "January 2026",
+    date: "January 23, 2026",
     certificateId: "9750285",
     downloadUrl: "/certificates/TYPESCRIPT_BASICS.pdf",
   },
@@ -188,8 +173,12 @@ const Qualifications = () => {
                           <p className="text-primary text-sm font-medium">{item.institution}</p>
                           <div className="flex items-center gap-2 mt-2 text-sm text-muted-foreground">
                             <Calendar className="w-4 h-4" />
-                            <span>{item.year}</span>
-                            <span className="text-white/20">•</span>
+                            {item.year && (
+                              <>
+                                <span>{item.year}</span>
+                                <span className="text-white/20">•</span>
+                              </>
+                            )}
                             <span>{item.status}</span>
                           </div>
                         </div>

@@ -26,13 +26,13 @@ const skills = {
 };
 
 const languages = [
-  { name: "English", level: "Fluent" },
-  { name: "Sepedi", level: "Native" },
-  { name: "Tshivenda", level: "Native" },
-  { name: "Setswana", level: "Conversational" },
-  { name: "Afrikaans", level: "Basic" },
-  { name: "isiZulu", level: "Basic" },
-  { name: "isiXhosa", level: "Basic" },
+  "English",
+  "Sepedi",
+  "Tshivenda",
+  "Setswana",
+  "Afrikaans",
+  "isiZulu",
+  "isiXhosa",
 ];
 
 const About = () => {
@@ -232,16 +232,15 @@ const About = () => {
             
             <div className="glass-strong rounded-2xl p-6 border border-white/10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                {languages.map((lang, i) => (
+                {languages.map((language, i) => (
                   <motion.div
-                    key={lang.name}
+                    key={language}
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.8 + i * 0.05 }}
                     className="p-3 rounded-xl bg-white/5 border border-white/10 text-center"
                   >
-                    <p className="font-medium text-foreground">{lang.name}</p>
-                    <p className="text-xs text-muted-foreground mt-1">{lang.level}</p>
+                    <p className="font-medium text-foreground">{language}</p>
                   </motion.div>
                 ))}
               </div>
