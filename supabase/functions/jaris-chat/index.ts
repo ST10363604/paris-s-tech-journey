@@ -32,8 +32,7 @@ BUSINESS & MANAGEMENT SKILLS:
 Business process analysis and optimization; business analysis (levels 2A, 3A and 3B); decision modelling and data analysis; project management (Agile & Waterfall) and IT leadership; CRM systems knowledge and ERP platforms; enterprise information systems; information systems planning and strategy; risk management and IT governance controls; ICT research methods; business communication and report writing; strategic thinking and analytical problem-solving.
 
 PROJECTS:
-- Vesta Bank — a modern banking website for Vesta Finance, with a clean financial interface and responsive design. Link: https://vesta-finance.vercel.app/
-- VESTA Hyper — a retail inventory management system with inventory management, barcode system, POS, invoicing, supplier management, reports, analytics and business operations. Link: https://vesta-hyper-stock-flow.vercel.app/
+- AI Organiser — a new AI organiser project by Paris. View its project details and code on GitHub: https://github.com/ST10363604/ai-organiser
 
 EDUCATION:
 - Rosebank International — Bachelor of Information Technology in Business Systems, completed
@@ -47,6 +46,7 @@ CERTIFICATIONS:
 - Networking Basics — Cisco Networking Academy (3 Oct 2026)
 - Operating Systems Basics — Cisco Networking Academy (3 Oct 2026)
 - Cybersecurity Fundamentals — IBM SkillsBuild (Oct 2026)
+- Data Science & Analytics — HP LIFE Certificate of Completion (presented 28 Dec 2026; serial fda10fda-6cb8-449f-95d6-2703bd1f55d8). The course covered data science and analytics practices, data-driven business, and related career skills.
 
 SOFT SKILLS:
 Strong communication and teamwork; analytical thinking and troubleshooting; adaptability, time management and reliability; attention to detail and eagerness to learn.

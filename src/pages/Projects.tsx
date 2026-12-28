@@ -4,28 +4,11 @@ import JarisAssistant from "@/components/JarisAssistant";
 
 const projects: { title: string; description: string; tech: string[]; liveUrl: string; image: string; featured: boolean }[] = [
   {
-    title: "Vesta Bank",
-    description: "A modern banking website for Vesta Finance, featuring a clean financial interface and responsive design for managing and exploring banking services online.",
-    tech: ["Web Development", "Responsive Design", "Fintech UI"],
-    liveUrl: "https://vesta-finance.vercel.app",
-    image: "🏦",
-    featured: true,
-  },
-  {
-    title: "VESTA Hyper",
-    description: "A retail inventory management system for VESTA Hyper, covering stock control with a barcode system, point of sale, invoicing, supplier management, and reporting with analytics for day-to-day business operations.",
-    tech: [
-      "Inventory Management",
-      "Barcode System",
-      "POS",
-      "Invoicing",
-      "Supplier Management",
-      "Reports",
-      "Analytics",
-      "Business Operations",
-    ],
-    liveUrl: "https://vesta-hyper-stock-flow.vercel.app/",
-    image: "🛒",
+    title: "AI Organiser",
+    description: "An AI-powered organiser project. Visit the GitHub repository to explore the project and its features.",
+    tech: ["AI", "GitHub"],
+    liveUrl: "https://github.com/ST10363604/ai-organiser",
+    image: "🧠",
     featured: true,
   },
 ];

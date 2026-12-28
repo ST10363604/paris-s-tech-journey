@@ -44,6 +44,14 @@ const certificates: {
     badge: ibmCybersecurityBadge,
   },
   {
+    title: "Data Science & Analytics",
+    issuer: "HP LIFE",
+    date: "December 28, 2026",
+    achievement: "Certificate of Completion",
+    certificateId: "fda10fda-6cb8-449f-95d6-2703bd1f55d8",
+    downloadUrl: "/certificates/Data_Science_Analytics_HPLIFE.pdf",
+  },
+  {
     title: "Introduction to Cybersecurity",
     issuer: "Cisco Networking Academy",
     date: "October 2026",
