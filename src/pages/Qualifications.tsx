@@ -5,6 +5,7 @@ import cyberBadge from "@/assets/introduction-to-cybersecurity.png";
 import networkingBadge from "@/assets/networking-basics.png";
 import osBadge from "@/assets/operating-systems-basics.png";
 import ibmCybersecurityBadge from "@/assets/cybersecurity-fundamentals.png";
+import hpLifeLogo from "@/assets/hp-life-logo.png";
 import Footer from "@/components/Footer";
 import JarisAssistant from "@/components/JarisAssistant";
 
@@ -12,7 +13,7 @@ const education = [
   {
     institution: "Rosebank International",
     qualification: "Bachelor of Information Technology in Business Systems",
-    year: "",
+    year: "2026 | NQF Level 7",
     status: "Completed",
     icon: GraduationCap,
   },
@@ -44,12 +45,22 @@ const certificates: {
     badge: ibmCybersecurityBadge,
   },
   {
+    title: "AI for Beginners",
+    issuer: "HP LIFE · HP Foundation",
+    date: "December 29, 2026",
+    achievement: "Certificate of Completion",
+    certificateId: "93c4d5e9-fbfc-453e-9527-d7a0499e50e6",
+    downloadUrl: "/certificates/AI_for_Beginners_HPLIFE.pdf",
+    badge: hpLifeLogo,
+  },
+  {
     title: "Data Science & Analytics",
-    issuer: "HP LIFE",
+    issuer: "HP LIFE · HP Foundation",
     date: "December 28, 2026",
     achievement: "Certificate of Completion",
     certificateId: "fda10fda-6cb8-449f-95d6-2703bd1f55d8",
     downloadUrl: "/certificates/Data_Science_Analytics_HPLIFE.pdf",
+    badge: hpLifeLogo,
   },
   {
     title: "Introduction to Cybersecurity",

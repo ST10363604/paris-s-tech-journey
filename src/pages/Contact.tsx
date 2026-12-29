@@ -123,7 +123,7 @@ const Contact = () => {
               <div>
                 <p className="font-medium text-foreground">Available for opportunities</p>
                 <p className="text-sm text-muted-foreground">
-                  Seeking junior software development, business systems, or IT analyst roles
+                  Keen to begin my career at Standard Bank and support clients across Africa
                 </p>
               </div>
             </div>

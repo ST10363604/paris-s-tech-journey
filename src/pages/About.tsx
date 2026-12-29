@@ -6,13 +6,14 @@ import JarisAssistant from "@/components/JarisAssistant";
 const skills = {
   technical: [
     "Python", "Java", "C#", "C++", "HTML/CSS", "JavaScript", "TypeScript",
-    "React", "Node.js", "Git", "MySQL", "Microsoft Access",
-    "Database Design & Administration", "Microsoft Azure (Basic)", "Google Cloud (Basic)",
+    "React", "Node.js", "Git", "GitHub", "Testing & Debugging", "SQL", "MySQL", "Microsoft Access",
+    "Database Design & Administration", "Data Analysis & Decision Modelling", "Data Validation",
+    "AI Fundamentals & Ethical AI", "Data Science & Analytics", "Microsoft Azure (Basic)", "Google Cloud (Basic)",
     "Linux (Basic)", "Windows 10/11", "Systems Analysis & Design", "IT Support & Troubleshooting",
     "Networking Fundamentals", "Cybersecurity Awareness", "UX / Human-Computer Interaction"
   ],
   business: [
-    "Business Process Analysis & Optimization", "Business Analysis (Levels 2A, 3A & 3B)",
+    "Business Process Analysis & Documentation", "Business Analysis (Levels 2A, 3A & 3B)",
     "Decision Modelling & Data Analysis", "Project Management (Agile & Waterfall)",
     "IT Leadership", "CRM Systems", "ERP Platforms", "Enterprise Information Systems",
     "Information Systems Planning & Strategy", "Risk Management & IT Governance",
@@ -91,15 +92,17 @@ const About = () => {
                   development, systems analysis, databases, and IT support.
                 </p>
                 <p>
-                  I combine technical skills with business analysis, project management, and ERP
-                  knowledge to build practical solutions that improve business processes and
-                  organizational performance.
+                  I combine technical skills with business analysis, project management, and IT risk
+                  awareness to turn complex requirements into working solutions. My academic highlights
+                  include Web Development (90%), Business Analysis 3A (86%), IT Risk Management (83%),
+                  and Systems Analysis &amp; Design (80%).
                 </p>
               </div>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  I'm eager to grow in a junior software development, business systems, or IT analyst
-                  role. I'm detail-oriented, multilingual, and committed to learning and teamwork.
+                  I'm keen to start my career at Standard Bank, learning from experienced professionals
+                  and helping build technology and services that support clients across Africa. I'm
+                  detail-oriented, multilingual, collaborative, and committed to learning.
                 </p>
                 <p>
                   I speak 7 languages and I'm constantly expanding my skill set through practical 

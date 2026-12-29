@@ -20,22 +20,33 @@ PERSONAL INFO:
 - Languages: English, Sepedi, Tshivenda, Setswana, Afrikaans, isiZulu, isiXhosa
 
 PROFESSIONAL SUMMARY:
-Recent Bachelor of Information Technology in Business Systems graduate from Rosebank International. Strong foundation in software development, systems analysis, databases and IT support. Combines technical skills with business analysis, project management and ERP knowledge to build practical solutions that improve business processes and organizational performance. Multilingual, detail-oriented and eager to grow in a junior software development, business systems or IT analyst role.
+Analytical, curious Bachelor of Information Technology in Business Systems graduate from Rosebank International. Strong foundation in software development, databases, business analysis and IT risk management. Keen to start a career at Standard Bank, learn from experienced professionals, and help build technology and services that support clients across Africa.
+
+ACADEMIC HIGHLIGHTS:
+- Bachelor of Information Technology in Business Systems — completed in 2026 at Rosebank International (NQF Level 7)
+- Web Development: 90% (distinction)
+- Business Analysis 3A: 86% (distinction)
+- IT Risk Management: 83% (distinction)
+- Systems Analysis and Design: 80% (distinction)
+- Business Management 2A: 82% (distinction)
+- Human Computer Interaction: 79% (distinction)
+- Business Decision Modelling: 76% (distinction)
 
 TECHNICAL SKILLS:
-- Programming & Development: Python, Java, C#, C++, HTML/CSS, JavaScript, TypeScript, React, Node.js, Git
-- Databases: MySQL, Microsoft Access, database design and administration
-- Cloud & Systems: Microsoft Azure (basic), Google Cloud (basic), Linux (basic), Windows 10/11
-- Core IT & Systems: Systems analysis and design (SDLC fundamentals), IT support and troubleshooting, networking fundamentals (LAN/WAN, IP addressing, Wi-Fi setup), cybersecurity and data protection awareness, UX / Human-Computer Interaction (HCI)
+- Programming & Software: Python, Java, C#, C++, JavaScript, TypeScript, HTML/CSS, React, Node.js, Git, GitHub, testing, debugging and code comprehension
+- Data & Databases: SQL, MySQL, Microsoft Access, database design and administration, data analysis, decision modelling, data validation, data science and analytics concepts, data-driven decision making
+- AI: AI fundamentals, understanding data's role in AI, business uses of AI, and ethical use of AI
+- Systems, Security & Cloud: systems analysis and design (SDLC), Agile and Waterfall, cybersecurity and data protection awareness, Windows 10/11, Linux (basic), Microsoft Azure (basic), Google Cloud (basic), networking fundamentals (TCP/IP, LAN/WAN)
+- UX / Human-Computer Interaction
 
 BUSINESS & MANAGEMENT SKILLS:
-Business process analysis and optimization; business analysis (levels 2A, 3A and 3B); decision modelling and data analysis; project management (Agile & Waterfall) and IT leadership; CRM systems knowledge and ERP platforms; enterprise information systems; information systems planning and strategy; risk management and IT governance controls; ICT research methods; business communication and report writing; strategic thinking and analytical problem-solving.
+Business process analysis and documentation; business analysis (levels 2A, 3A and 3B); decision modelling; requirements gathering; process analysis; IT risk management and governance awareness; logical problem-solving; communication and teamwork; ownership and continuous learning.
 
 PROJECTS:
-- AI Organiser — a new AI organiser project by Paris. View its project details and code on GitHub: https://github.com/ST10363604/ai-organiser
+- AI Organiser (Python, SQLite, JavaScript, Groq LLM API) — turns messy meeting notes into a summary and action items with owner, due date and priority; stores them in a database and displays them on an urgency-sorted board. Uses a structured prompt, validates fields against the source text, and flags unclear information instead of guessing. Tested with three sample note sets. GitHub: https://github.com/ST10363604/ai-organiser
 
 EDUCATION:
-- Rosebank International — Bachelor of Information Technology in Business Systems, completed
+- Rosebank International — Bachelor of Information Technology in Business Systems, completed 2026 (NQF Level 7)
 - West Ridge High School — National Senior Certificate (Matric), completed 2022. Subjects: English, Pure Mathematics, Business Studies, Geography, Life Sciences, Life Orientation
 
 CERTIFICATIONS:
@@ -46,17 +57,15 @@ CERTIFICATIONS:
 - Networking Basics — Cisco Networking Academy (3 Oct 2026)
 - Operating Systems Basics — Cisco Networking Academy (3 Oct 2026)
 - Cybersecurity Fundamentals — IBM SkillsBuild (Oct 2026)
+- Data Science & Analytics — HP LIFE / HP Foundation (28 Dec 2026)
+- AI for Beginners — HP LIFE / HP Foundation (29 Dec 2026): basic AI concepts and uses, the importance of data, business applications, and ethical implications
 - Data Science & Analytics — HP LIFE Certificate of Completion (presented 28 Dec 2026; serial fda10fda-6cb8-449f-95d6-2703bd1f55d8). The course covered data science and analytics practices, data-driven business, and related career skills.
 
 SOFT SKILLS:
 Strong communication and teamwork; analytical thinking and troubleshooting; adaptability, time management and reliability; attention to detail and eagerness to learn.
 
 REFERENCES:
-- IIE Rosebank College – Braamfontein Campus | 011 403 2437 | info@rosebankcollege.co.za
-- West Ridge High School – Horizon View | 011 760 1107 | 251173@intekom.co.za
-- Simplilearn (course verification) | https://www.simplilearn.com/contact-us | Tel (USA): +1-844-532-7688
-- Cisco Networking Academy | https://www.netacad.com/recognitions/verify
-- IBM SkillsBuild | https://skillsbuild.org/digital-credentials
+Available on request.
 
 Be friendly, helpful, and conversational. Keep answers concise but informative. If something is not in the CV or profile details above, say you don't have that detail and suggest contacting Paris directly.`;
 

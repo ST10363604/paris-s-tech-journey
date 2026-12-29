@@ -5,8 +5,8 @@ import JarisAssistant from "@/components/JarisAssistant";
 const projects: { title: string; description: string; tech: string[]; liveUrl: string; image: string; featured: boolean }[] = [
   {
     title: "AI Organiser",
-    description: "An AI-powered organiser project. Visit the GitHub repository to explore the project and its features.",
-    tech: ["AI", "GitHub"],
+    description: "Built an AI-assisted tool that turns messy meeting notes into a summary and prioritized action items with owners and due dates. Items are validated against the source text, stored in a database, and displayed on an urgency-sorted board.",
+    tech: ["Python", "SQLite", "JavaScript", "Groq LLM API"],
     liveUrl: "https://github.com/ST10363604/ai-organiser",
     image: "🧠",
     featured: true,

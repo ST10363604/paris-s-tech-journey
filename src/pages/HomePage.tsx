@@ -14,8 +14,8 @@ const HomePage = () => {
 
   const skills = [
     "Python", "Java", "C#", "C++", "JavaScript", "TypeScript",
-    "React", "Node.js", "MySQL", "Microsoft Access", "Git",
-    "Azure", "Google Cloud", "Linux", "Windows 10/11"
+    "HTML/CSS", "React", "Node.js", "SQL", "MySQL", "Microsoft Access",
+    "Git", "GitHub", "Azure", "Google Cloud", "Linux", "Windows 10/11"
   ];
 
   return (
@@ -59,7 +59,7 @@ const HomePage = () => {
                   <span className="text-gradient">Paris</span>
                 </h1>
                 <p className="text-2xl md:text-3xl text-foreground font-display mt-3">
-                  IT & Business Systems Graduate
+                  Graduate | Technology, Data &amp; Business Systems
                 </p>
               </motion.div>
 
@@ -70,9 +70,21 @@ const HomePage = () => {
                 transition={{ delay: 0.4 }}
                 className="text-muted-foreground text-lg leading-relaxed max-w-lg"
               >
-                Recent Bachelor of Information Technology in Business Systems graduate from Rosebank
-                International. I combine software development, systems analysis, databases, and IT
-                support with business knowledge to build solutions that improve how organizations work.
+                Analytical, curious Bachelor of Information Technology in Business Systems graduate
+                from Rosebank International. I bring strengths in software development, databases,
+                business analysis, and IT risk management, with a focus on practical technology that
+                supports clients and organizations.
+              </motion.p>
+
+              <motion.p
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.45 }}
+                className="text-sm leading-relaxed text-muted-foreground max-w-lg"
+              >
+                Academic distinctions: Web Development (90%), Business Analysis 3A (86%), IT Risk
+                Management (83%), and Systems Analysis &amp; Design (80%). Keen to begin my career at
+                Standard Bank and help build technology and services that support clients across Africa.
               </motion.p>
 
               {/* Location & Contact */}
