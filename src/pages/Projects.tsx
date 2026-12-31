@@ -5,7 +5,7 @@ import JarisAssistant from "@/components/JarisAssistant";
 const projects: { title: string; description: string; tech: string[]; liveUrl: string; image: string; featured: boolean }[] = [
   {
     title: "AI Organiser",
-    description: "Built an AI-assisted tool that turns messy meeting notes into a summary and prioritized action items with owners and due dates. Items are validated against the source text, stored in a database, and displayed on an urgency-sorted board.",
+    description: "Built with Python, SQLite, JavaScript, and the Groq LLM API, AI Organiser turns messy meeting notes into summaries and action items with an owner, due date, and priority. It validates extracted details against the source, flags uncertainty, and shows saved tasks on an urgency-sorted board.",
     tech: ["Python", "SQLite", "JavaScript", "Groq LLM API"],
     liveUrl: "https://github.com/ST10363604/ai-organiser",
     image: "🧠",

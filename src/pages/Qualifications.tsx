@@ -34,6 +34,7 @@ const certificates: {
   certificateId: string;
   downloadUrl: string;
   badge?: string;
+  badgeAlt?: string;
 }[] = [
   {
     title: "Cybersecurity Fundamentals",
@@ -52,6 +53,7 @@ const certificates: {
     certificateId: "93c4d5e9-fbfc-453e-9527-d7a0499e50e6",
     downloadUrl: "/certificates/AI_for_Beginners_HPLIFE.pdf",
     badge: hpLifeLogo,
+    badgeAlt: "HP LIFE logo",
   },
   {
     title: "Data Science & Analytics",
@@ -61,6 +63,7 @@ const certificates: {
     certificateId: "fda10fda-6cb8-449f-95d6-2703bd1f55d8",
     downloadUrl: "/certificates/Data_Science_Analytics_HPLIFE.pdf",
     badge: hpLifeLogo,
+    badgeAlt: "HP LIFE logo",
   },
   {
     title: "Introduction to Cybersecurity",
@@ -234,7 +237,7 @@ const Qualifications = () => {
                     {cert.badge ? (
                       <img
                         src={cert.badge}
-                        alt={`${cert.title} badge`}
+                        alt={cert.badgeAlt ?? `${cert.title} badge`}
                         className="w-16 h-16 rounded-xl border border-primary/20 object-cover"
                       />
                     ) : (

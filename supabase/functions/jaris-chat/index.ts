@@ -59,7 +59,6 @@ CERTIFICATIONS:
 - Cybersecurity Fundamentals — IBM SkillsBuild (Oct 2026)
 - Data Science & Analytics — HP LIFE / HP Foundation (28 Dec 2026)
 - AI for Beginners — HP LIFE / HP Foundation (29 Dec 2026): basic AI concepts and uses, the importance of data, business applications, and ethical implications
-- Data Science & Analytics — HP LIFE Certificate of Completion (presented 28 Dec 2026; serial fda10fda-6cb8-449f-95d6-2703bd1f55d8). The course covered data science and analytics practices, data-driven business, and related career skills.
 
 SOFT SKILLS:
 Strong communication and teamwork; analytical thinking and troubleshooting; adaptability, time management and reliability; attention to detail and eagerness to learn.
